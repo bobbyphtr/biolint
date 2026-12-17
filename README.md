@@ -94,6 +94,7 @@ python3 biolint.py --fix -o custom_outputs/repaired.fa \
 | **BED / GFF / GTF** | Python | `CRLF_LINE_ENDING`, `INVALID_COLUMN_COUNT`, `NON_NUMERIC_COORDINATE`, `INVALID_COORDINATES`, `MIXED_CHR_PREFIX` | Normalizes mixed `chr` prefixes to majority style & strips `\r\n`; flags invalid coordinates as `[MANUAL REVIEW]` |
 | **CSV / TSV** | Python | `CRLF_LINE_ENDING`, `INCONSISTENT_COLUMN_COUNT`, `DUPLICATE_ROW_ID`, `EXCEL_CORRUPTED_GENE` (e.g. `2-Sep`, `1-Mar`) | Strips `\r\n`; flags Excel-mangled genes and row errors as `[MANUAL REVIEW]` |
 
-## Sample Datasets
 
-Sample files in [samples/original_sample/](samples/original_sample/) include both valid references (such as the 1.06 MB *C. elegans* `ce.fa` genome from `samtools/htslib`) and broken inputs (such as Biopython's `nucleotide_lib.fa` with a duplicate `>RABGSTB` header, plus FASTA, FASTQ, BED, and CSV error cases). See [samples/original_sample/SOURCES.md](samples/original_sample/SOURCES.md) for full provenance and URLs.
+## AI Disclosure
+
+Portions of the code, refactoring, sample fixture curation, and documentation in this repository were developed with the assistance of AI coding tools (Google Antigravity). All architectural decisions, feature scoping, code style requirements, edge-case testing (such as wrap-width retention and safe non-destructive `--fix` behavior), and final verification were directed and reviewed by the **author**.
