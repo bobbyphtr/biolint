@@ -1,6 +1,6 @@
 # biolint
 
-Zero-dependency pre-flight command-line linter and safe non-destructive fixer for core bioinformatics file formats (**FASTA**, **FASTQ**, **BED/GFF/GTF**, and **CSV/TSV**).
+Pre-flight command-line linter and safe non-destructive fixer for core bioinformatics file formats (**FASTA**, **FASTQ**, **BED/GFF/GTF**, and **CSV/TSV**).
 
 `biolint` pairs a compiled C streaming FASTA scanner (`fastascan.c`) with a modular Python 3 CLI and standard-library checkers to catch silent formatting bugs before downstream pipelines fail.
 
